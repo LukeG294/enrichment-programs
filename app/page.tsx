@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react"
 import { ArrowUp, GraduationCap, Search, X } from "lucide-react"
 import ProgramCard from "@/components/program-card"
 import FilterPanel from "@/components/filter-panel"
+import ThemeToggle from "@/components/theme-toggle"
 import type { CounselingProgram } from "@/lib/counseling-programs"
 import { loadPrograms } from "@/lib/programs"
 import { PROGRAM_CATEGORIES } from "@/lib/program-categories"
@@ -203,9 +204,12 @@ export default function Home() {
       {/* Header */}
       <div className="border-b border-border ">
         <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
-          <div className="mb-6 flex items-center gap-3">
-            {LOGO_PATH && <Image src={LOGO_PATH} alt={LOGO_ALT} width={48} height={48} priority />}
-            <h1 className="text-3xl font-bold text-foreground">{SITE_HEADING}</h1>
+          <div className="mb-6 flex items-center justify-between gap-3">
+            <div className="flex items-center gap-3">
+              {LOGO_PATH && <Image src={LOGO_PATH} alt={LOGO_ALT} width={48} height={48} priority />}
+              <h1 className="text-3xl font-bold text-foreground">{SITE_HEADING}</h1>
+            </div>
+            <ThemeToggle />
           </div>
 
           {RESOURCE_LINK_URL && (
