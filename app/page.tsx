@@ -8,6 +8,7 @@ import ThemeToggle from "@/components/theme-toggle"
 import type { CounselingProgram } from "@/lib/counseling-programs"
 import { loadPrograms, SheetLoadError } from "@/lib/programs"
 import { PROGRAM_CATEGORIES } from "@/lib/program-categories"
+import { matchesSearchQuery } from "@/lib/search"
 import Image from "next/image"
 import { usePathname, useRouter, useSearchParams, type ReadonlyURLSearchParams } from "next/navigation"
 
@@ -256,16 +257,9 @@ function HomeContent() {
   }, [programs])
 
   const filteredPrograms = useMemo(() => {
-    const query = debouncedSearchQuery.trim().toLowerCase()
-
     return programs.filter((program) => {
-      if (query) {
-        const haystack = [program.program, program.organization, program.description ?? "", program.location ?? "", ...program.tags]
-          .join(" ")
-          .toLowerCase()
-        if (!haystack.includes(query)) {
-          return false
-        }
+      if (!matchesSearchQuery(program, debouncedSearchQuery)) {
+        return false
       }
 
       if (debouncedFilters.location.length > 0 && (!program.location || !debouncedFilters.location.includes(program.location))) {
