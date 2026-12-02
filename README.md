@@ -80,7 +80,7 @@ app itself. See [`.env.example`](.env.example) for the full list:
   own image file in `public/` and point this at it). Leave blank for no logo.
 - `NEXT_PUBLIC_RESOURCE_LINK_LABEL` / `NEXT_PUBLIC_RESOURCE_LINK_URL` — an optional banner button
   linking to any extra resource (a policy page, an FAQ, etc.). Leave both blank to hide it.
-- `NEXT_PUBLIC_REPO_URL` — where the small GitHub icon in the footer links (defaults to the upstream repo; set it to an empty value to hide the icon)
+- `NEXT_PUBLIC_REPO_URL` — where the small GitHub icon next to the theme toggle links (defaults to the upstream repo; set it to an empty value to hide the icon)
 - `NEXT_PUBLIC_FONT_STYLESHEET_URL` — an optional external font stylesheet `<link>`.
 
 ## Development

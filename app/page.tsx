@@ -348,7 +348,21 @@ function HomeContent() {
               {LOGO_PATH && <Image src={LOGO_PATH} alt={LOGO_ALT} width={48} height={48} priority />}
               <h1 className="text-3xl font-bold text-foreground">{SITE_HEADING}</h1>
             </div>
-            <ThemeToggle />
+            <div className="flex shrink-0 items-center gap-2">
+              {REPO_URL && (
+                <a
+                  href={REPO_URL}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="View source and contribute on GitHub"
+                  title="View source and contribute on GitHub"
+                  className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-border text-muted-foreground transition hover:bg-muted hover:text-foreground"
+                >
+                  <GitHubMark className="h-5 w-5" />
+                </a>
+              )}
+              <ThemeToggle />
+            </div>
           </div>
 
           {RESOURCE_LINK_URL && (
@@ -524,21 +538,6 @@ function HomeContent() {
           </div>
         </div>
       </div>
-
-      {REPO_URL && (
-        <footer className="mx-auto flex max-w-7xl justify-center px-4 pb-8 pt-2 sm:px-6 lg:px-8">
-          <a
-            href={REPO_URL}
-            target="_blank"
-            rel="noreferrer"
-            aria-label="View source and contribute on GitHub"
-            title="View source and contribute on GitHub"
-            className="text-muted-foreground/50 transition-colors hover:text-foreground focus-visible:text-foreground"
-          >
-            <GitHubMark className="h-5 w-5" />
-          </a>
-        </footer>
-      )}
 
       <button
         type="button"
