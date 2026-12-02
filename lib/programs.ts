@@ -20,7 +20,7 @@ export class SheetLoadError extends Error {
   }
 }
 
-const normalizeTags = (tags: unknown): string[] => {
+export const normalizeTags = (tags: unknown): string[] => {
   if (Array.isArray(tags)) {
     return tags.map((tag) => String(tag).trim()).filter(Boolean)
   }
@@ -38,7 +38,7 @@ const toNullableString = (value: unknown): string | null => {
   return trimmed ? trimmed : null
 }
 
-const mapRow = (row: Record<string, unknown>): CounselingProgram | null => {
+export const mapRow = (row: Record<string, unknown>): CounselingProgram | null => {
   const id = Number(row.id)
   if (!Number.isFinite(id)) {
     return null
