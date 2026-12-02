@@ -527,6 +527,15 @@ function HomeContent() {
             ) : showEmptyState ? (
               <div className="rounded-lg border border-border bg-card p-12 text-center">
                 <p className="text-muted-foreground">No programs match your search criteria. Try adjusting your filters.</p>
+                {hasActiveFilters && (
+                  <button
+                    type="button"
+                    onClick={clearFilters}
+                    className="mt-4 rounded-full border border-border px-4 py-2 text-sm font-medium text-foreground transition hover:bg-muted"
+                  >
+                    Clear filters
+                  </button>
+                )}
               </div>
             ) : null}
           </div>
