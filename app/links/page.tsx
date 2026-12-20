@@ -5,7 +5,7 @@ export const metadata = {
   robots: { index: false, follow: false },
 }
 
-type LinkStatus = "ok" | "blocked" | "broken"
+type LinkStatus = "ok" | "blocked" | "unreachable" | "broken"
 
 interface LinkCheckResult {
   id: number
@@ -19,6 +19,7 @@ interface LinkCheckResult {
 
 const results = linkCheck.results as LinkCheckResult[]
 const broken = results.filter((result) => result.status === "broken")
+const unreachable = results.filter((result) => result.status === "unreachable")
 const blocked = results.filter((result) => result.status === "blocked")
 
 function ResultsTable({ rows }: { rows: LinkCheckResult[] }) {
@@ -76,12 +77,31 @@ export default function LinksPage() {
 
         <section className="mt-8">
           <h2 className="text-lg font-semibold text-foreground">Broken ({broken.length})</h2>
-          <p className="mb-3 text-sm text-muted-foreground">Confirmed dead: a 404, a 5xx, or unreachable entirely.</p>
+          <p className="mb-3 text-sm text-muted-foreground">
+            Confirmed dead: the origin server itself responded with a 404, 410, or 5xx.
+          </p>
           {broken.length > 0 ? (
             <ResultsTable rows={broken} />
           ) : (
             <div className="rounded-lg border border-border bg-card p-6 text-center text-muted-foreground">
               No broken links as of the last check.
+            </div>
+          )}
+        </section>
+
+        <section className="mt-10">
+          <h2 className="text-lg font-semibold text-foreground">Couldn't connect ({unreachable.length})</h2>
+          <p className="mb-3 text-sm text-muted-foreground">
+            No response at all — DNS failure, connection refused, or timeout. Less certain than the "Broken" list
+            above: this can mean the site is genuinely down, but it can also mean the checker's own network (GitHub
+            Actions' shared IPs) is being firewalled by that specific institution. Worth a manual check before
+            treating as dead.
+          </p>
+          {unreachable.length > 0 ? (
+            <ResultsTable rows={unreachable} />
+          ) : (
+            <div className="rounded-lg border border-border bg-card p-6 text-center text-muted-foreground">
+              None as of the last check.
             </div>
           )}
         </section>

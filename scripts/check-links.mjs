@@ -17,6 +17,16 @@
 // bot-mitigation that's more suspicious of a non-default UA than of none
 // at all. A 401/403/406 is recorded as "blocked" (ambiguous, possibly just
 // anti-bot) rather than retried with a different identity.
+//
+// A connection-level failure (DNS/timeout/refused — no HTTP response at
+// all) is recorded as "unreachable", separately from "broken" (an actual
+// 404/410/5xx from the origin). The first run of this script from GitHub
+// Actions found several well-known, presumably-live institutions (Rockefeller
+// University among them — independently confirmed reachable from elsewhere
+// the same day) as connection failures, almost certainly GitHub's shared
+// runner IPs being firewalled by those institutions, not dead sites. An
+// explicit HTTP status is trustworthy regardless of who's asking; "couldn't
+// connect at all" isn't, so it gets its own, more hedged bucket.
 import { execFile } from "node:child_process"
 import { writeFile } from "node:fs/promises"
 import { promisify } from "node:util"
@@ -84,12 +94,16 @@ async function checkLink(program) {
     }
   }
 
-  return {
-    ...program,
-    status: "broken",
-    httpStatus: last.httpCode,
-    reason: last.httpCode ? `HTTP ${last.httpCode}` : "unreachable (DNS/connection/timeout)",
+  if (last.httpCode === null) {
+    return {
+      ...program,
+      status: "unreachable",
+      httpStatus: null,
+      reason: "no response (DNS/connection/timeout)",
+    }
   }
+
+  return { ...program, status: "broken", httpStatus: last.httpCode, reason: `HTTP ${last.httpCode}` }
 }
 
 async function mapWithConcurrency(items, limit, fn) {
@@ -129,7 +143,9 @@ async function main() {
 
   const broken = results.filter((r) => r.status === "broken").length
   const blocked = results.filter((r) => r.status === "blocked").length
-  console.log(`Done: ${results.length - broken - blocked} ok, ${blocked} blocked, ${broken} broken.`)
+  const unreachable = results.filter((r) => r.status === "unreachable").length
+  const ok = results.length - broken - blocked - unreachable
+  console.log(`Done: ${ok} ok, ${blocked} blocked, ${unreachable} unreachable, ${broken} broken.`)
 
   const output = {
     lastChecked: new Date().toISOString(),
