@@ -1,0 +1,38 @@
+name: Check links
+
+on:
+  schedule:
+    # Mondays at 13:00 UTC. Weekly is plenty — the Sheet changes by hand
+    # occasionally, links don't usually rot overnight.
+    - cron: "0 13 * * 1"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  check-links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - run: npm ci
+
+      - run: node scripts/check-links.mjs
+
+      - name: Commit results if changed
+        run: |
+          if git diff --quiet -- data/link-check.json; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/link-check.json
+          git commit -m "chore: update link check results"
+          git push
