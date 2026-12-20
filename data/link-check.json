@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-20T05:33:28.105Z",
+  "lastChecked": "2026-12-20T05:41:17.810Z",
   "results": [
     {
       "id": 1,
@@ -87,9 +87,9 @@
       "program": "Pre-College at Skidmore",
       "organization": "Skidmore College",
       "link": "https://www.skidmore.edu/precollege/",
-      "status": "ok",
-      "httpStatus": 200,
-      "reason": null
+      "status": "broken",
+      "httpStatus": null,
+      "reason": "unreachable (DNS/connection/timeout)"
     },
     {
       "id": 11,
@@ -285,9 +285,9 @@
       "program": "One Wellesley Summer",
       "organization": "Wellesley College",
       "link": "https://summer.wellesley.edu/",
-      "status": "ok",
-      "httpStatus": 200,
-      "reason": null
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
     },
     {
       "id": 33,
@@ -303,9 +303,9 @@
       "program": "Performing Arts Summer Camp",
       "organization": "School of Creative and Performing Arts",
       "link": "https://www.socapa.org/index",
-      "status": "ok",
-      "httpStatus": 200,
-      "reason": null
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
     },
     {
       "id": 35,
@@ -519,9 +519,9 @@
       "program": "United Nations Advanced Training",
       "organization": "Stanley Prep",
       "link": "https://stanleyprep.com/united-nations-advanced-training-summer-leadership/",
-      "status": "ok",
-      "httpStatus": 200,
-      "reason": null
+      "status": "broken",
+      "httpStatus": null,
+      "reason": "unreachable (DNS/connection/timeout)"
     },
     {
       "id": 59,
@@ -564,9 +564,9 @@
       "program": "Warwick Pre-University Summer",
       "organization": "University of Warwick",
       "link": "https://warwick.ac.uk/study/summer-with-warwick/pre-university-summer-school/",
-      "status": "ok",
-      "httpStatus": 200,
-      "reason": null
+      "status": "broken",
+      "httpStatus": null,
+      "reason": "unreachable (DNS/connection/timeout)"
     },
     {
       "id": 64,
@@ -708,9 +708,9 @@
       "program": "High School Summer Leadership Program",
       "organization": "National Hispanic Institute",
       "link": "https://www.nationalhispanicinstitute.org/Programs",
-      "status": "blocked",
-      "httpStatus": 403,
-      "reason": "HTTP 403"
+      "status": "broken",
+      "httpStatus": 404,
+      "reason": "HTTP 404"
     },
     {
       "id": 80,
@@ -915,18 +915,18 @@
       "program": "Department of Defense/Army Educational Outreach Program",
       "organization": "Dept. of Defense",
       "link": "https://www.usaeop.com/program/high-school-internships/",
-      "status": "ok",
-      "httpStatus": 200,
-      "reason": null
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
     },
     {
       "id": 103,
       "program": "Department of Energy Student Programs and Internships",
       "organization": "Dept. of Energy",
       "link": "https://energy.gov/student-programs-and-internships",
-      "status": "ok",
-      "httpStatus": 200,
-      "reason": null
+      "status": "broken",
+      "httpStatus": null,
+      "reason": "unreachable (DNS/connection/timeout)"
     },
     {
       "id": 104,
@@ -996,18 +996,18 @@
       "program": "IFRE Volunteers Abroad",
       "organization": "IFRE Volunteers",
       "link": "http://www.ifrevolunteers.org/internship/ngo_internship.php",
-      "status": "ok",
-      "httpStatus": 200,
-      "reason": null
+      "status": "broken",
+      "httpStatus": null,
+      "reason": "unreachable (DNS/connection/timeout)"
     },
     {
       "id": 112,
       "program": "Indiana University Cancer Center, Indianapolis, IN Summer Research Program",
       "organization": "Indiana University",
       "link": "https://cancer.iu.edu/education/training/summer-research/",
-      "status": "ok",
-      "httpStatus": 200,
-      "reason": null
+      "status": "broken",
+      "httpStatus": null,
+      "reason": "unreachable (DNS/connection/timeout)"
     },
     {
       "id": 113,
@@ -1266,9 +1266,9 @@
       "program": "GoBeyond Global Service Adventures",
       "organization": "Global Expeditions Group",
       "link": "https://www.gobeyondtravel.com/",
-      "status": "ok",
-      "httpStatus": 200,
-      "reason": null
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
     },
     {
       "id": 142,
@@ -1383,9 +1383,9 @@
       "program": "Pacific Northwest National Lab High School Student Programs",
       "organization": "Pac NW National Lab",
       "link": "https://workbasedlearning.pnnl.gov/default.aspx?topic=High_School_Students",
-      "status": "ok",
-      "httpStatus": 200,
-      "reason": null
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
     },
     {
       "id": 155,
@@ -1401,9 +1401,9 @@
       "program": "Rockefeller University Science Outreach Program (NY)",
       "organization": "Rockefeller University",
       "link": "https://www.rockefeller.edu/outreach/lab-initiative/summer-science/",
-      "status": "broken",
-      "httpStatus": null,
-      "reason": "unreachable (DNS/connection/timeout)"
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
     },
     {
       "id": 157,
@@ -1428,9 +1428,9 @@
       "program": "Sandia National Laboratory Pre-college Internship Program",
       "organization": "Sandia National Lab",
       "link": "http://www.sandia.gov/careers/students_postdocs/internships/index.html",
-      "status": "ok",
-      "httpStatus": 200,
-      "reason": null
+      "status": "broken",
+      "httpStatus": null,
+      "reason": "unreachable (DNS/connection/timeout)"
     },
     {
       "id": 160,
@@ -1689,9 +1689,9 @@
       "program": "Walter Reed Army Institute of Research-Gains in the Education of Mathematics and Science (GEMS)",
       "organization": "Walter Reed Institute",
       "link": "https://www.usaeop.com/program/silverspring/",
-      "status": "ok",
-      "httpStatus": 200,
-      "reason": null
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
     },
     {
       "id": 194,
@@ -1725,9 +1725,9 @@
       "program": "Scripps Research Institute, La Jolla, CA – Program Details",
       "organization": "Scripps Research Institute",
       "link": "https://education.scripps.edu/k-12-outreach/ca-outreach/",
-      "status": "ok",
-      "httpStatus": 200,
-      "reason": null
+      "status": "broken",
+      "httpStatus": null,
+      "reason": "unreachable (DNS/connection/timeout)"
     },
     {
       "id": 198,
@@ -1797,9 +1797,9 @@
       "program": "Leadership Initiatives Summer Internship Program",
       "organization": "Leadership Initiatives: Youth Development Programs",
       "link": "https://lichangesummer.org/2023/advanced-law-trial-internship/",
-      "status": "broken",
-      "httpStatus": 404,
-      "reason": "HTTP 404"
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
     },
     {
       "id": 206,
@@ -2067,9 +2067,9 @@
       "program": "Scripps Research Institute High School Internship Program",
       "organization": "Scripps Research Institute",
       "link": "http://education.scripps.edu/community/california/hsintern/index.html",
-      "status": "ok",
-      "httpStatus": 200,
-      "reason": null
+      "status": "broken",
+      "httpStatus": null,
+      "reason": "unreachable (DNS/connection/timeout)"
     },
     {
       "id": 236,
@@ -2212,7 +2212,7 @@
       "organization": "Boston Leadership Institute",
       "link": "https://www.bostonleadershipinstitute.com/",
       "status": "ok",
-      "httpStatus": 200,
+      "httpStatus": 202,
       "reason": null
     },
     {
@@ -2563,7 +2563,7 @@
       "organization": "The Boz Institute",
       "link": "https://bozinstitute.org/",
       "status": "ok",
-      "httpStatus": 200,
+      "httpStatus": 202,
       "reason": null
     }
   ]
