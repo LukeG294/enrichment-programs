@@ -90,6 +90,10 @@ npm install
 npm run dev
 ```
 
+`data/link-check.json` is generated, not hand-edited — a weekly GitHub Actions workflow
+(`.github/workflows/check-links.yml`) re-checks every program link and commits the result, which
+`/links` (unlisted — not linked from the homepage) renders as a broken-link report.
+
 ## Contributing
 
 Issues and PRs are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md) to get set up, and check the

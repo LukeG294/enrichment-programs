@@ -1,0 +1,2570 @@
+{
+  "lastChecked": "2026-12-20T05:33:28.105Z",
+  "results": [
+    {
+      "id": 1,
+      "program": "American Chemical Society Project SEED",
+      "organization": "American Chemical Society",
+      "link": "https://www.acs.org/education/students/highschool/seed.html",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 2,
+      "program": "Adelphi University Pre-College Program",
+      "organization": "Adelphi University",
+      "link": "https://www.adelphi.edu/summer/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 3,
+      "program": "Pre-College at Johns Hopkins",
+      "organization": "Johns Hopkins University",
+      "link": "https://summer.jhu.edu/programs-courses/pre-college-programs/",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 4,
+      "program": "Pre-College at Northeastern",
+      "organization": "Northeastern University",
+      "link": "https://precollegeprograms.northeastern.edu/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 5,
+      "program": "Pre-College at Pace",
+      "organization": "Pace University",
+      "link": "https://www.pace.edu/pre-college-immersion-program?utm_source=slate&utm_medium=email&utm_campaign=precollege_immersion_programs&utm_term=2021&utm_content=counselor_invite&utm_content=counselor_invite&utm_campaign=precollege&utm_source=slate&utm_term=2021&utm_medium=email",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 6,
+      "program": "University of Michigan - Joy of Coding",
+      "organization": "University of Michigan",
+      "link": "https://joyofcoding.eecs.umich.edu/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 7,
+      "program": "Pre-College at Pratt",
+      "organization": "Pratt Institute",
+      "link": "https://www.pratt.edu/academics/continuing-education-and-professional/precollege/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 8,
+      "program": "Vanderbilt Summer Academy",
+      "organization": "Vanderbilt University",
+      "link": "https://pty.vanderbilt.edu/for-students/vsa/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 9,
+      "program": "Pre-College at Seattle University",
+      "organization": "Seattle University",
+      "link": "https://www.seattleu.edu/precollege/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 10,
+      "program": "Pre-College at Skidmore",
+      "organization": "Skidmore College",
+      "link": "https://www.skidmore.edu/precollege/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 11,
+      "program": "Pre-College at Stanford",
+      "organization": "Stanford University",
+      "link": "https://summerinstitutes.spcs.stanford.edu/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 12,
+      "program": "Pre-College at UC-Berkeley",
+      "organization": "UC-Berkeley",
+      "link": "https://precollege.berkeley.edu/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 13,
+      "program": "Pre-College at University of Rochester",
+      "organization": "University of Rochester",
+      "link": "https://admissions.rochester.edu/pre-college/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 14,
+      "program": "American Fisheries Society - Hutton Scholars Program",
+      "organization": "American Fisheries Society",
+      "link": "https://hutton.fisheries.org/",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 15,
+      "program": "Pre-College at University of York",
+      "organization": "University of York",
+      "link": "https://www.york.ac.uk/global-summer/pre-university/",
+      "status": "broken",
+      "httpStatus": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "id": 16,
+      "program": "Pre-College at UW-Madison",
+      "organization": "University of Wisconsin-Madison",
+      "link": "https://precollege.wisc.edu/?utm_source=registrar_office%20&utm_medium=email%20&utm_id=precollege23&utm_term=registration_counselors&elqTrackId=75178498377a4de0bc967c5b2af2095d&elq=e51af2e81dcb42b48b20d84bf4964011&elqaid=31230&elqat=1&elqCampaignId=21201",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 17,
+      "program": "Pre-College at Wentworth Institute of Technology (Impact Lab)",
+      "organization": "Wentworth Institute of Technology",
+      "link": "https://wit.edu/admissions/pre-college/impact-lab",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 18,
+      "program": "Pre-College at WPI",
+      "organization": "Worcester Polytechnic Institute",
+      "link": "https://www.wpi.edu/academics/pre-collegiate/summer-programs",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 19,
+      "program": "Pre-College Politics, Activism and Leadership Institute",
+      "organization": "Emerson College",
+      "link": "https://www.emerson.edu/academics/pre-college",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 20,
+      "program": "Pre-College University of the Pacific",
+      "organization": "University of the Pacific",
+      "link": "https://www.pacific.edu/about-pacific/summer/precollege-summer-program",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 21,
+      "program": "Cachet (College Admissions Collaborative Highlighting Engineering and Technology)",
+      "organization": "Various college campuses around the United States",
+      "link": "https://www.cachetinfo.org/stem-resources-/-summer-programs?utm_source=cachetSTEM&utm_medium=email&utm_campaign=counselors",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 22,
+      "program": "St. Albans School of Public Service",
+      "organization": "St. Albans School",
+      "link": "https://sps.stalbansschool.org/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 23,
+      "program": "Summer at UChicago",
+      "organization": "University of Chicago",
+      "link": "https://summer.uchicago.edu/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 24,
+      "program": "Summer Discovery Program",
+      "organization": "Summer Discovery",
+      "link": "https://www.summerdiscovery.com/uc-santa-barbara",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 25,
+      "program": "Summer Leaders Academy",
+      "organization": "Fordham University",
+      "link": "https://mx.technolutions.net/ss/c/u001.4rmNeuee6Ito2NNEcjvRmqd0tNEiPeryUmfa0uKzaHWNQpOQqZPfWpv8kvT-ZIiE/4ma/qILwU86bQ9m0W2O8a54IAQ/h6/h001.RlzRZy4QIZEUvuO8F6RbFqMY2V9yuzGu6u1yQJaw8UI",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 26,
+      "program": "Sustainable Futures",
+      "organization": "Smith College",
+      "link": "https://www.smith.edu/academics/precollege-programs/sustainable",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 27,
+      "program": "TASIS-The American School in Switzerland",
+      "organization": "TASIS-The American School in Switzerland",
+      "link": "https://www.tasis.ch/summer/programs/hsp",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 28,
+      "program": "Teen Life",
+      "organization": "Various Locations",
+      "link": "https://www.teenlife.com/category/summer/?program-type=summer",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 29,
+      "program": "Pre College at Ringling College",
+      "organization": "Ringling College of Art & Design",
+      "link": "https://www.ringling.edu/hsteens/",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 30,
+      "program": "NYU Tisch - Online HS Workshops",
+      "organization": "NYU",
+      "link": "https://tischspecialprograms.slideroom.com/?utm_source=High+School+Counselor+List&utm_campaign=f727b9fb2c-HSCounselorList_Summer2025_Online_Workshops&utm_medium=email&utm_term=0_371d13bfad-f727b9fb2c-1442297364&mc_cid=f727b9fb2c&mc_eid=49778df189#/login/program/81292",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 31,
+      "program": "Pre-College at Pace University",
+      "organization": "Pace University",
+      "link": "https://www.pace.edu/pre-college-immersion-program?utm_source=slate&utm_medium=email&utm_campaign=precollege_immersion_programs&utm_term=2021&utm_content=counselor_invite&utm_content=counselor_invite&utm_campaign=precollege&utm_source=slate&utm_term=2021&utm_medium=email",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 32,
+      "program": "One Wellesley Summer",
+      "organization": "Wellesley College",
+      "link": "https://summer.wellesley.edu/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 33,
+      "program": "Oxbow Summer Art Institute",
+      "organization": "The Oxbow School",
+      "link": "https://www.oxbowschool.org/summer",
+      "status": "broken",
+      "httpStatus": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "id": 34,
+      "program": "Performing Arts Summer Camp",
+      "organization": "School of Creative and Performing Arts",
+      "link": "https://www.socapa.org/index",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 35,
+      "program": "Pre-College at Barnard",
+      "organization": "Barnard College",
+      "link": "https://precollege.barnard.edu/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 36,
+      "program": "Pre-College at Boston University",
+      "organization": "Boston University",
+      "link": "https://www.bu.edu/summer/high-school-programs/?utm_source=Summer+Term+2023&utm_campaign=0519800304-ST-HS-Students-Website-Launch-2023-Dec-2022_COPY_0&utm_medium=email&utm_term=0_fc97da993a-0519800304-616800975",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 37,
+      "program": "Pre-College at CA College of the Arts",
+      "organization": "College of the Arts",
+      "link": "http://www.cca.edu/precollege",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 38,
+      "program": "Pre-College at Carnegie Mellon",
+      "organization": "Carnegie Mellon University",
+      "link": "https://www.cmu.edu/pre-college/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 39,
+      "program": "Pre-College at Colorado College",
+      "organization": "Colorado College",
+      "link": "https://www.coloradocollege.edu/offices/summersession/pre-college/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 40,
+      "program": "Pre-College at Columbia",
+      "organization": "Columbia University",
+      "link": "https://precollege.sps.columbia.edu/highschool/online/courses/3-week",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 41,
+      "program": "Pre-College at GWU",
+      "organization": "George Washington University",
+      "link": "https://summer.gwu.edu/precollege",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 42,
+      "program": "Pre-College at Penn",
+      "organization": "University of Pennsylvania",
+      "link": "https://hs.sas.upenn.edu/summer-programs/pre-college-program",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 43,
+      "program": "Pre-College at RISD",
+      "organization": "RISD",
+      "link": "http://precollege.risd.edu/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 44,
+      "program": "Pre-College at University of Rochester",
+      "organization": "University of Rochester",
+      "link": "https://enrollment.rochester.edu/precollege/#tab4",
+      "status": "broken",
+      "httpStatus": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "id": 45,
+      "program": "Pre-College at University of the Pacific",
+      "organization": "University of the Pacific",
+      "link": "https://www.pacific.edu/about-pacific/summer/precollege-summer-program",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 46,
+      "program": "Pre-College Program at Washington University - St. Louis",
+      "organization": "Washington University in St. Louis",
+      "link": "https://precollege.wustl.edu/?_ga=2.229064796.1366617452.1701809500-1849850127.1701809500",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 47,
+      "program": "Pre-College Summer Programs at WPI",
+      "organization": "WPI",
+      "link": "https://www.wpi.edu/academics/pre-collegiate/summer-programs",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 48,
+      "program": "Summer Arts Clinic",
+      "organization": "University of Wisconsin",
+      "link": "https://precollege.wisc.edu/summer-arts-clinic/?utm_source=registrar_office&utm_medium=email+&utm_campaign=precollege24&utm_term=registration_counselors",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 49,
+      "program": "Summer Teen Art Institute",
+      "organization": "Rhode Island School of Design (RISD)",
+      "link": "https://ce.risd.edu/summer-teen-art-institute/?utm_campaign=cp25&utm_content=promo-app-open2&utm_medium=email&utm_source=slate",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 50,
+      "program": "embARC",
+      "organization": "UC Berkeley",
+      "link": "https://mailchi.mp/6674568056e0/uc-berkeley-2022-embarc-summer-design-academy",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 51,
+      "program": "Harvard Summer School",
+      "organization": "Harvard University",
+      "link": "https://www.summer.harvard.edu/high-school-programs",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 52,
+      "program": "National Geographic Student Expeditions",
+      "organization": "National Geographic",
+      "link": "https://ngstudentexpeditions.com/",
+      "status": "broken",
+      "httpStatus": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "id": 53,
+      "program": "National High School Institute",
+      "organization": "Northwestern University",
+      "link": "http://nhsi.northwestern.edu/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 54,
+      "program": "National Student Leadership Conference - Career Exploration Program",
+      "organization": "Various Locations",
+      "link": "https://www.nslcleaders.org/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 55,
+      "program": "Notre Dame Summer Scholars",
+      "organization": "Notre Dame University",
+      "link": "http://precollege.nd.edu/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 56,
+      "program": "NYU Pre-College Summer Program",
+      "organization": "NYU",
+      "link": "https://www.nyu.edu/admissions/high-school-programs/precollege.html",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 57,
+      "program": "TCU Neeley Analytics Academy",
+      "organization": "TCU",
+      "link": "https://www.neeley.tcu.edu/Page/TCU-Neeley-Analytics-Academy/bfe90666-9f4d-4d6b-91e8-c9026714831e",
+      "status": "broken",
+      "httpStatus": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "id": 58,
+      "program": "United Nations Advanced Training",
+      "organization": "Stanley Prep",
+      "link": "https://stanleyprep.com/united-nations-advanced-training-summer-leadership/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 59,
+      "program": "Various Programs",
+      "organization": "TeenLife.com",
+      "link": "https://www.teenlife.com/category/summer/?program-type=summer",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 60,
+      "program": "Pre-College @ Penn",
+      "organization": "University of Pennsylvania",
+      "link": "https://www.sas.upenn.edu/summer/programs/high-school/pre-college",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 61,
+      "program": "Pre-College and Abroad Programs",
+      "organization": "University of Rochester",
+      "link": "https://enrollment.rochester.edu/precollege/#tab4",
+      "status": "broken",
+      "httpStatus": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "id": 62,
+      "program": "Pre-College at Bentley University",
+      "organization": "Bentley University",
+      "link": "https://www.bentley.edu/precollege",
+      "status": "blocked",
+      "httpStatus": 406,
+      "reason": "HTTP 406"
+    },
+    {
+      "id": 63,
+      "program": "Warwick Pre-University Summer",
+      "organization": "University of Warwick",
+      "link": "https://warwick.ac.uk/study/summer-with-warwick/pre-university-summer-school/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 64,
+      "program": "Stevens Select Summer Scholars Program",
+      "organization": "Stevens Institute of Technology",
+      "link": "https://www.stevens.edu/admissions/pre-college-programs/summer-2021-virtual-pre-college-programs",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 65,
+      "program": "Pre-College at Notre Dame (Online)",
+      "organization": "Virtual",
+      "link": "https://ablink.precollegeprograms.org/f/a/_YtYAIj8qypU2Qu84HQs4g~~/AAQRxQA~/RgRn-mQyP0SFaHR0cHM6Ly9wcmVjb2xsZWdlb25saW5lLm5kLmVkdS8_dXRtX3NvdXJjZT1lbWFpbCZ1dG1fbWVkaXVtPWludGVybmFsJnV0bV9jYW1wYWlnbj1uZF9jb3Vuc2Vsb3JzX3Byb2dyYW1hbm5vdW5jZW1lbnQmbGlkPTIyN25wemsxNWhxd1cDc3BjQgpmEDLfF2Zx2kKuUhFtdmF1Z2huQGxqY2RzLm9yZ1gEAAACzA~~",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 66,
+      "program": "Pre-College Immersion at Pace University",
+      "organization": "Pace University",
+      "link": "https://www.pace.edu/pre-college-immersion-program?utm_source=slate&utm_medium=email&utm_campaign=precollege_immersion_programs&utm_term=2021&utm_content=counselor_invite&utm_content=counselor_invite&utm_campaign=precollege&utm_source=slate&utm_term=2021&utm_medium=email",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 67,
+      "program": "World of Business Reading Group (WBRG)",
+      "organization": "Virtual",
+      "link": "https://www.wbrg.org/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 68,
+      "program": "Aspirnaut Summer Research Internships for High School Students",
+      "organization": "Aspirnaut",
+      "link": "https://aspirnaut.org/high-school-internships/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 69,
+      "program": "Badger PreCollege Program",
+      "organization": "University of Wisconsin",
+      "link": "https://precollege.wisc.edu/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 70,
+      "program": "Cambridge Scholars' Program",
+      "organization": "University of Cambridge",
+      "link": "https://cambridgescholarsprogramme.com/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 71,
+      "program": "College Preparation Program",
+      "organization": "Northwestern University",
+      "link": "https://www.northwestern.edu/academics/pre-collegiate-programs.html",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 72,
+      "program": "Economics for Leaders",
+      "organization": "Foundation for Teaching Economics",
+      "link": "https://www.fte.org/students/economics-for-leaders-program/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 73,
+      "program": "Glion Summer Program",
+      "organization": "Glion University",
+      "link": "https://www.glion.edu/programs/glion-summer-program/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 74,
+      "program": "Iacocca Global Entrepreneurship Intensive (IGEI)",
+      "organization": "Lehigh University",
+      "link": "https://global.lehigh.edu/iacocca-institute/IGEI",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 75,
+      "program": "International Leadership & Business Internship",
+      "organization": "Leadership Initiatives: Youth Development Programs",
+      "link": "https://lichangesummer.org/all-programs/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 76,
+      "program": "Leap Foundation",
+      "organization": "Pepperdine University",
+      "link": "https://www.leapfoundation.com/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 77,
+      "program": "Les Roches Summer Program",
+      "organization": "Les Roches University",
+      "link": "https://lesroches.edu/programs/summer-programs/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 78,
+      "program": "School of Business at Stevens Institute of Technology",
+      "organization": "Stevens Institute of Technology",
+      "link": "https://mx.technolutions.net/ss/c/u001.jxaZRujEt1lhE0WEp4QewO93Lxv2b3iv8I11GzFpJHdgdafvUbYKoqjc56_eHb3tzOZV5gDdKJr4nZJYq-Zz0RASVSm8BkxdJki_Fn7t_UAy8vrA1LJMKv8q7TNGCrHg5X5uOIYKNfGapRpBpeeHiQ/4d8/eOvOYxpeSuuFlwnnPJD_XQ/h1/h001.ekB0tWb1WTHtLt1JYpWTdzWi4Rte1Ez4fOxIwqYYePE",
+      "status": "broken",
+      "httpStatus": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "id": 79,
+      "program": "High School Summer Leadership Program",
+      "organization": "National Hispanic Institute",
+      "link": "https://www.nationalhispanicinstitute.org/Programs",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 80,
+      "program": "Global Educational Adventures",
+      "organization": "Broadreach",
+      "link": "http://www.gobroadreach.com/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 81,
+      "program": "Pre-College at Vanderbilt",
+      "organization": "Vanderbilt University",
+      "link": "https://pty.vanderbilt.edu/for-students/vsa/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 82,
+      "program": "Pre-College at Wake Forest",
+      "organization": "Wake Forest University",
+      "link": "https://precollege.wfu.edu/",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 83,
+      "program": "Gettysburg College - Eisenhower Institute",
+      "organization": "Gettysburg College",
+      "link": "https://www.gettysburg.edu/eisenhower-institute/high-school-programs/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 84,
+      "program": "Fir Acres Workshop in Writing and Thinking",
+      "organization": "Lewis and Clark College",
+      "link": "https://college.lclark.edu/programs/fir_acres/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 85,
+      "program": "American Collegiate Adventures",
+      "organization": "American Collegiate Adventures",
+      "link": "http://www.acasummer.com/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 86,
+      "program": "American University-Community of Scholars",
+      "organization": "American University",
+      "link": "https://www.american.edu/sis/communityofscholars/",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 87,
+      "program": "Boston University Academy of Media Production",
+      "organization": "Boston University",
+      "link": "https://combeyond.bu.edu/workshop/academy-of-media-production/",
+      "status": "broken",
+      "httpStatus": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "id": 88,
+      "program": "Boston University Summer Journalism Academy",
+      "organization": "Boston University",
+      "link": "https://combeyond.bu.edu/offering/summer-journalism-academy-bu/?j=484635&sfmc_sub=330289191&l=205_HTML&u=14191708&mid=514005790&jb=22008&utm_source=sfmc&utm_medium=email&utm_campaign=COM+Summer+Journalism+Academy+Email+to+Counselors+APRIL&utm_term=Boston+University+Summer+Journalism+Academy&utm_id=484635&sfmc_id=330289191",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 89,
+      "program": "Adelphi University Pre-College Program: Business and Entrepreneurship",
+      "organization": "Adelphi University",
+      "link": "https://www.adelphi.edu/high-school-students/summer-pre-college-program/programs/entrepreneurship/",
+      "status": "broken",
+      "httpStatus": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "id": 90,
+      "program": "AMDA - High School Conservatory",
+      "organization": "AMDA",
+      "link": "https://www.amda.edu/highschool/programs?type=summer#find-program",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 91,
+      "program": "Boston University RISE Internship/Practicum",
+      "organization": "Boston University",
+      "link": "https://www.bu.edu/summer/high-school-programs/rise-internship-practicum/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 92,
+      "program": "Broad Institute Center for Genome Research",
+      "organization": "Broad Institute",
+      "link": "https://www.broadinstitute.org/partnerships/education/k-12-outreach/broad-summer-scholars-program",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 93,
+      "program": "Cooper Union Summer Art Intensive",
+      "organization": "Cooper Union",
+      "link": "https://cooper.edu/academics/outreach-and-pre-college/summer-art-intensive?utm_source=Cooper+Union+Newsletters&utm_campaign=2f77df30c2-EMAIL_CAMPAIGN_2023_01_27_06_24&utm_medium=email&utm_term=0_-2f77df30c2-%5BLIST_EMAIL_ID%5D&mc_cid=2f77df30c2&mc_eid=1b003821fd",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 94,
+      "program": "Discover the World of Communication",
+      "organization": "American University",
+      "link": "https://www.american.edu/soc/discover/course-descriptions.cfm",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 95,
+      "program": "Bronx Zoo Teen Internship Program (Wildlife Conservation Society)",
+      "organization": "Bronx Zoo",
+      "link": "https://bronxzoo.com/learn/youth",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 96,
+      "program": "Center for Excellence in Education-Research Science Institute @ MIT",
+      "organization": "MIT",
+      "link": "https://www.cee.org/programs/apply-rsi",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 97,
+      "program": "City of Hope Summer Student Academy",
+      "organization": "City of Hope Summer Student Academy",
+      "link": "https://www.cityofhope.org/academics/irell-and-manella-graduate-school-of-biological-sciences/summer-student-academy",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 98,
+      "program": "Cooper Union University Research Internship Program",
+      "organization": "Cooper Union",
+      "link": "https://cooper.edu/engineering/stem/summer",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 99,
+      "program": "Cornell University, Boyce Thompson Institute",
+      "organization": "Cornell University",
+      "link": "https://btiscience.org/education-outreach/high-school-research-internships/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 100,
+      "program": "Craig Venter Institute Internship Program",
+      "organization": "JCVI",
+      "link": "https://www.jcvi.org/careers#internships",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 101,
+      "program": "Department of Agriculture Internships (Multiple locations)",
+      "organization": "Dept. of Agriculture",
+      "link": "https://www.nal.usda.gov/about-us/internships",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 102,
+      "program": "Department of Defense/Army Educational Outreach Program",
+      "organization": "Dept. of Defense",
+      "link": "https://www.usaeop.com/program/high-school-internships/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 103,
+      "program": "Department of Energy Student Programs and Internships",
+      "organization": "Dept. of Energy",
+      "link": "https://energy.gov/student-programs-and-internships",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 104,
+      "program": "Education Program for Under-represented Persons (STEP-UP)",
+      "organization": "National Institutes of Health",
+      "link": "https://www.niddk.nih.gov/research-funding/research-programs/diversity-programs/research-training-opportunities-students/step-up?dkrd=dkscx0004#core-mission",
+      "status": "broken",
+      "httpStatus": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "id": 105,
+      "program": "Fermi National Accelerator Laboratory QuarkNet Summer Research Program",
+      "organization": "Fermi Lab",
+      "link": "https://internships.fnal.gov/quarknet-summer-research-program/",
+      "status": "broken",
+      "httpStatus": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "id": 106,
+      "program": "George Mason University Aspiring Scientists Summer Internship Program",
+      "organization": "George Mason University",
+      "link": "https://science.gmu.edu/assip",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 107,
+      "program": "Georgetown/Lombardi Comprehensive Cancer Center Summer High School Volunteer Program",
+      "organization": "Georgetown University",
+      "link": "https://lombardi.georgetown.edu/education/summer_volunteer/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 108,
+      "program": "Goddard Space Flight Center High School Internship Program (NASA)",
+      "organization": "NASA",
+      "link": "https://www.nasa.gov/learning-resources/for-students-grades-9-12/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 109,
+      "program": "Helen Woodward Animal Shelter Volunteers",
+      "organization": "Helen Woodward Animal Shelter",
+      "link": "https://animalcenter.org/get-involved/volunteer",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 110,
+      "program": "Hofstra University Summer Science Research Program",
+      "organization": "Hofstra University",
+      "link": "http://www.hofstra.edu/academics/colleges/hclas/sse/index.html",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 111,
+      "program": "IFRE Volunteers Abroad",
+      "organization": "IFRE Volunteers",
+      "link": "http://www.ifrevolunteers.org/internship/ngo_internship.php",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 112,
+      "program": "Indiana University Cancer Center, Indianapolis, IN Summer Research Program",
+      "organization": "Indiana University",
+      "link": "https://cancer.iu.edu/education/training/summer-research/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 113,
+      "program": "Inspiring Girls Expedition",
+      "organization": "Inspiring Girls Expedition",
+      "link": "https://www.inspiringgirls.org/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 114,
+      "program": "Johns Hopkins Applied Physics Lab ASPIRE High School Mentoring Program",
+      "organization": "Johns Hopkins University",
+      "link": "https://secwww.jhuapl.edu/stem/aspire/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 115,
+      "program": "Joint Bioenergy Institute U.S. Department of Energy",
+      "organization": "US Dept. of Energy",
+      "link": "http://www.jbei.org/education/research-experiences/high-school-research-experiences/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 116,
+      "program": "Pre-College at Emerson",
+      "organization": "Emerson College",
+      "link": "https://www.emerson.edu/academics/pre-college",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 117,
+      "program": "Magee Women’s Research Institute High School Summer Internship Program",
+      "organization": "Magee Women's Hospital",
+      "link": "https://mageewomens.org/for-researchers/education/high-school-summer-internship-program",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 118,
+      "program": "Michigan State University High School Honors Science Program",
+      "organization": "Michigan State",
+      "link": "http://education.msu.edu/hshsp",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 119,
+      "program": "NASA Student Internship Opportunities",
+      "organization": "NASA",
+      "link": "https://intern.nasa.gov/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 120,
+      "program": "National Cancer Institute Werner H. Kirsten Student Intern Program",
+      "organization": "National Cancer Institute",
+      "link": "https://ncifrederick.cancer.gov/careers/student_programs/internships/sip",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 121,
+      "program": "National Eye Institute Diversity in Vision Research and Ophthalmology Internship",
+      "organization": "National Eye Institute",
+      "link": "https://www.nei.nih.gov/grants-and-training/training-nei/internships-and-student-programs/divro-summer-internship-program",
+      "status": "broken",
+      "httpStatus": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "id": 122,
+      "program": "National Heart, Lung and Blood Institute Summer Internship Program in Biomedical Research",
+      "organization": "National Institutes of Health",
+      "link": "https://www.nhlbi.nih.gov/grants-and-training/training-and-career-development/summer-internship-biomedical-research",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 123,
+      "program": "National Human Genome Research Institute Summer Institute in Biomedical Research",
+      "organization": "National Human Genome Institute",
+      "link": "http://www.genome.gov/10000218",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 124,
+      "program": "National Institute of Arthritis and Musculoskeletal Diseases",
+      "organization": "NIAMS",
+      "link": "https://www.niams.nih.gov/labs/education-training/student-research-training/summer-student-program",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 125,
+      "program": "National Institute of Environmental Health Sciences-Summers of Discovery",
+      "organization": "National Inst. of Environmental Health",
+      "link": "https://www.niehs.nih.gov/careers/research/summers/process/index.cfm",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 126,
+      "program": "National Institute of Neurological Disorders and Stroke Summer Internship Program",
+      "organization": "National Institutes of Health",
+      "link": "https://www.ninds.nih.gov/Funding/Training-Career-Awards/Summer-Internships",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 127,
+      "program": "National Institute of Standards and Technology Summer High School Intern Program",
+      "organization": "NIST",
+      "link": "http://www.nist.gov/ohrm/staffing/ship.cfm",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 128,
+      "program": "National Institutes of Health Office of Biotechnology Activities Summer Internship",
+      "organization": "National Institutes of Health",
+      "link": "https://www.training.nih.gov/programs/hs-sip",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 129,
+      "program": "National Science Foundation Student Opportunities",
+      "organization": "NSF",
+      "link": "http://www.nsf.gov/careers/careertypes/pathways.jsp",
+      "status": "broken",
+      "httpStatus": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "id": 130,
+      "program": "Boston University Summer Term: Creative Writing",
+      "organization": "Boston University",
+      "link": "https://www.bu.edu/summer/high-school-programs/academic-immersion/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 131,
+      "program": "Boston University Summer Term: Psychology",
+      "organization": "Boston University",
+      "link": "https://www.bu.edu/summer/high-school-programs/academic-immersion/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 132,
+      "program": "Bucknell Academy Summer Experience (BASE)",
+      "organization": "Bucknell University",
+      "link": "http://bucknell.edu/BASE",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 133,
+      "program": "California Youth Think Tank",
+      "organization": "The Young Center and the University of Southern California",
+      "link": "http://theyoungcenter.com/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 134,
+      "program": "Center for Language Studies",
+      "organization": "Beloit College",
+      "link": "https://www.beloit.edu/cls/program/",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 135,
+      "program": "Civil War Institute Summer Conference",
+      "organization": "Gettysburg College",
+      "link": "https://www.gettysburg.edu/civil-war-institute/summer-conference/registration-form",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 136,
+      "program": "Close Up Washington D.C.",
+      "organization": "Institute for Deliberative Democracy",
+      "link": "https://www.closeup.org/high-school/high-school-programs/summer-programs/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 137,
+      "program": "Community of Scholars",
+      "organization": "American University",
+      "link": "http://american.edu/sis/communityofscholars/",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 138,
+      "program": "Creative Writing Workshop",
+      "organization": "Smith College",
+      "link": "https://www.smith.edu/academics/precollege-programs/creative-writing",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 139,
+      "program": "Emerging Journalists Program at Elon University",
+      "organization": "Elon University",
+      "link": "https://mx.technolutions.net/ss/c/gsby7xed_Q9kJKoUKuDGdCxiewlSDZ8yjnJn_AyrJIexLE-ce48Zsm9PwVt1wDjaQal0Oge4NBriRMXgz4xkWEzfZefDBKO5iNK3txxGMBHiwFjBcOINSqOlSwN3K0SQ8pVIzpcYDJJo1X70pQPLhOhbesvoZJYqtlZhCNQcK_FV5MnIxeBmYCDIwpIwejOo/431/Y617s5WMQiO7RF42qMxwMA/h2/95oXLejBRMwHFHgrpQvRrFJMOOemzoKEZonRyQ8WWXM",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 140,
+      "program": "Global Leadership Youth Program",
+      "organization": "La Jolla Country Day School/San Diego Diplomacy Council",
+      "link": "https://sandiegodiplomacy.org/what-we-do/student-programs/",
+      "status": "broken",
+      "httpStatus": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "id": 141,
+      "program": "GoBeyond Global Service Adventures",
+      "organization": "Global Expeditions Group",
+      "link": "https://www.gobeyondtravel.com/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 142,
+      "program": "Great Books Summer Program",
+      "organization": "Various Colleges Worldwide",
+      "link": "https://greatbookssummer.com/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 143,
+      "program": "High School Summer Program",
+      "organization": "University College Dublin",
+      "link": "https://www.ucd.ie/global/study-at-ucd/studyatucd-unitedstatesofamericausa/summerprogrammes/summerhighschoolprogram/",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 144,
+      "program": "High School Summer Study and Travel programs",
+      "organization": "Hillsdale College",
+      "link": "http://hillsdale.edu/hs-programs",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 145,
+      "program": "History Camp",
+      "organization": "National History Academy, The Foxcroft School",
+      "link": "https://www.historycamp.com/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 146,
+      "program": "Hollinsummer Program",
+      "organization": "Hollinsummer University",
+      "link": "https://www.hollins.edu/academics/hollinsummer/",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 147,
+      "program": "Liberal Arts Experience",
+      "organization": "Carleton College",
+      "link": "https://apps.carleton.edu/summer/clae/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 148,
+      "program": "Medill-Northwestern Journalism Institute",
+      "organization": "Northwestern University",
+      "link": "https://cherubs.medill.northwestern.edu/2019/",
+      "status": "broken",
+      "httpStatus": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "id": 149,
+      "program": "Pre College - Art and Design",
+      "organization": "Ringling College of Art & Design",
+      "link": "https://www.ringling.edu/PreCollege",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 150,
+      "program": "Pre-College @ WIlliam & Mary",
+      "organization": "College of William & Mary",
+      "link": "https://www.wm.edu/as/undergraduate/more-pathways/summer/index.php",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 151,
+      "program": "Pre-College at Abilene Christian University",
+      "organization": "Abilene Christian University",
+      "link": "https://acu.edu/admissions-aid/rising-scholars/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 152,
+      "program": "Pre-College at Adelphi University",
+      "organization": "Adelphi University",
+      "link": "https://www.adelphi.edu/high-school-students/summer-pre-college-program/programs/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 153,
+      "program": "Ohio Agricultural Research and Development Center Research Internship",
+      "organization": "Ohio State University",
+      "link": "https://plantpath.osu.edu/internships",
+      "status": "broken",
+      "httpStatus": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "id": 154,
+      "program": "Pacific Northwest National Lab High School Student Programs",
+      "organization": "Pac NW National Lab",
+      "link": "https://workbasedlearning.pnnl.gov/default.aspx?topic=High_School_Students",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 155,
+      "program": "Princeton Plasma Physics Lab Summer Internship Program (NJ)",
+      "organization": "Princeton",
+      "link": "https://www.pppl.gov/education/science-education/programs/high-school-semester-long-internship-high-school-summer",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 156,
+      "program": "Rockefeller University Science Outreach Program (NY)",
+      "organization": "Rockefeller University",
+      "link": "https://www.rockefeller.edu/outreach/lab-initiative/summer-science/",
+      "status": "broken",
+      "httpStatus": null,
+      "reason": "unreachable (DNS/connection/timeout)"
+    },
+    {
+      "id": 157,
+      "program": "Salk Institute for Biological Studies High School Summer Enrichment Program",
+      "organization": "Salk Institute",
+      "link": "https://www.salk.edu/about/education-outreach/programs/high-school-scholars/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 158,
+      "program": "San Diego Zoo Internships (CA)",
+      "organization": "San Diego Zoo",
+      "link": "http://www.sandiegozoo.org/jobs/internships.html",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 159,
+      "program": "Sandia National Laboratory Pre-college Internship Program",
+      "organization": "Sandia National Lab",
+      "link": "http://www.sandia.gov/careers/students_postdocs/internships/index.html",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 160,
+      "program": "Sanford Research, Sioux Falls, SD Sanford PROMISE Scholars Program",
+      "organization": "Sanford Research",
+      "link": "https://research.sanfordhealth.org/academic-programs/k-12-programs/high-school-research-scholars-program",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 161,
+      "program": "Smithsonian Environmental Research Center Volunteer Opportunities",
+      "organization": "SERC",
+      "link": "https://serc.si.edu/volunteer",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 162,
+      "program": "Smithsonian Institution Science Education Center Internship Program",
+      "organization": "Smithsonian",
+      "link": "https://www.ssec.si.edu/smithsonian-science-education-center-internship-program",
+      "status": "broken",
+      "httpStatus": null,
+      "reason": "unreachable (DNS/connection/timeout)"
+    },
+    {
+      "id": 163,
+      "program": "Stanford Clinical Science Technology and Medicine Summer Program",
+      "organization": "Stanford",
+      "link": "https://med.stanford.edu/anesthesia/education/SASI.html",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 164,
+      "program": "Stony Brook University Simons Summer Research Program",
+      "organization": "Stony Brook University",
+      "link": "http://www.stonybrook.edu/simons",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 165,
+      "program": "Texas Tech University Clark Scholars Program",
+      "organization": "Texas Tech",
+      "link": "http://www.depts.ttu.edu/honors/academicsandenrichment/affiliatedandhighschool/clarks",
+      "status": "broken",
+      "httpStatus": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "id": 166,
+      "program": "The Jackson Laboratory Summer Student Program",
+      "organization": "Jackson Laboratory",
+      "link": "https://www.jax.org/education-and-learning/high-school-students-and-undergraduates/learn-earn-and-explore/admission",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 167,
+      "program": "The Wistar Institute Summer Fellowship Program",
+      "organization": "Wistar Institute",
+      "link": "https://wistar.org/education-training/high-school-fellowship-biomedical-research",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 168,
+      "program": "UC-Davis Young Scholars Program",
+      "organization": "UC-Davis",
+      "link": "https://education.ucdavis.edu/young-scholars-program",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 169,
+      "program": "UC-Santa Barbara Research Mentorship Program",
+      "organization": "UC-Santa Barbara",
+      "link": "http://summer.ucsb.edu/rmp",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 170,
+      "program": "UCLA Medical Volunteer at Westwood Facilities",
+      "organization": "UCLA",
+      "link": "https://www.uclahealth.org/volunteer/high-school-students",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 171,
+      "program": "UCSD Extension Summer Enrichment Programs",
+      "organization": "UCSD",
+      "link": "https://extension.ucsd.edu/courses-and-programs/pre-college",
+      "status": "broken",
+      "httpStatus": 500,
+      "reason": "HTTP 500"
+    },
+    {
+      "id": 172,
+      "program": "UNH-IOL High School Summer Internship Program",
+      "organization": "University of New Hampshire",
+      "link": "https://www.iol.unh.edu/students/highschool-internship",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 173,
+      "program": "University of Iowa Secondary Student Training Program",
+      "organization": "University of Iowa",
+      "link": "http://catalog.registrar.uiowa.edu/university-college/secondary-student-training-program/",
+      "status": "broken",
+      "httpStatus": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "id": 174,
+      "program": "University of Maryland - Eastern Shore (Geosciences) (HBCU)",
+      "organization": "University of Maryland-Eastern Shore",
+      "link": "https://wwwcp.umes.edu/geosciences/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 175,
+      "program": "University of Maryland Eastern Shore, Living Marine Resources Cooperative Science Center",
+      "organization": "University of Maryland-Eastern Shore",
+      "link": "https://www.umes.edu/Geosciences/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 176,
+      "program": "University of Minnesota Medical School, Lillehei Heart Institute-Summer Research Scholars Program",
+      "organization": "University of Minnesota",
+      "link": "https://www.heart.umn.edu/educational-programs/summer-research-scholars-program",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 177,
+      "program": "University of Pittsburgh Cancer Institute Summer Academy",
+      "organization": "University of Pittsburgh",
+      "link": "https://hillmanresearch.upmc.edu/training/high-school-and-undergrad/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 178,
+      "program": "University of Washington School of Medicine-Neurological Surgery Summer Student Program",
+      "organization": "University of Washington",
+      "link": "https://neurosurgery.uw.edu/education/summer-student-programs",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 179,
+      "program": "US Department of Defense-Junior Science & Humanities Symposium",
+      "organization": "Dept. of Defense",
+      "link": "https://jshs.org/region/california-southern/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 180,
+      "program": "Weizmann Institute of Science International Summer Science Institute",
+      "organization": "Weizmann Institute of Science",
+      "link": "http://www.weizmann-usa.org/about/education/bessie-f-lawrence-international-summer-science-institute",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 186,
+      "program": "Mentor Immersion",
+      "organization": "A Virtual Research Experience",
+      "link": "https://pty.vanderbilt.edu/for-students/mentor-immersion/mentor-immersion-experiences/#spring",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 187,
+      "program": "Environmental Internships (Multiple locations)",
+      "organization": "Cyber Sierra",
+      "link": "https://www.cyber-sierra.com/nrjobs/summer.html",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 188,
+      "program": "Pre-College @ Muhlenberg College",
+      "organization": "Muhlenberg College",
+      "link": "https://www.muhlenberg.edu/admissions-aid/pre-college-summer-programs-muhlenberg-college/",
+      "status": "broken",
+      "httpStatus": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "id": 189,
+      "program": "National Cancer Institute Cancer Epidemiology and Genetics Summer Internship Program",
+      "organization": "National Cancer Institute",
+      "link": "http://dceg.cancer.gov/fellowship-training/become-a-summer-intern",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 190,
+      "program": "Clark University Summer Game Studio",
+      "organization": "Clark University",
+      "link": "https://www.clarku.edu/schools/becker-school-of-design-and-technology/summer/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 191,
+      "program": "The Edge",
+      "organization": "University of Delaware",
+      "link": "https://mx.technolutions.net/ss/c/XXc6adqa997Wg7dFYCT9VpmgN0WUIZIJdcJj9SV2n3k/37r/Zyu4CHH_S12mmL90CM3HjQ/h2/wEtt_gbE88mdplHlhkWRiH9xvpS3DEqT3QJlP1w0_W8",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 192,
+      "program": "Tisch Summer High School Residential Program",
+      "organization": "NYU-Tisch",
+      "link": "https://tischspecialprograms.slideroom.com/#/login/program/89623",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 193,
+      "program": "Walter Reed Army Institute of Research-Gains in the Education of Mathematics and Science (GEMS)",
+      "organization": "Walter Reed Institute",
+      "link": "https://www.usaeop.com/program/silverspring/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 194,
+      "program": "Pre-College @ Sarah Lawrence College",
+      "organization": "Sarah Lawrence College",
+      "link": "https://www.sarahlawrence.edu/precollege/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 195,
+      "program": "West Point’s Summer Leaders Experience (SLE)",
+      "organization": "US Militray Academy West Point",
+      "link": "https://mx.technolutions.net/ss/c/u001.9EIdx9SSuBeanwtvCgIyf3CcFZ4ETIvRo-WZMzVdhEm_qD7QgapilgwHLtF9AOKcowiko6ZjGtUOlJX95Hy5OBDRpJVvd62Dtx85fpYhdWZdq6x_OoL4LfwZvlxAkqHf7ufNVSsIOILtvJZQBI4MMvYFdGtHmMYVOAgcMFuBsOGrjY6bTY4xR17wuQAIpvf71M9vGDkwI-BCh7Q4_sg34MzInsMyxfZH7fwRHtTY9uuitDzmH2bAtTcDOaNAnMu7QXs7wN99ie0lcH4zOw20DpsM1d63odNrFS4783gOF0_G9vDpNGo7RBd5pgv3CGJxxtyM29KK2toCsOnSRYJ-aYZBhLQp4wtfvBxaml-OCYOczbNtI6I0KGxvDpqeC31GqGEXovktdl9mW8FzeUbv7j5eGzZIJAkpiZlC-jrJERBLt1B4R5Gor0wi7mcRwL0FTjO24YFFzj4B9t_m4azJSlf88RY94QDqY9KgriDFIljTtZQbhFHWm17yDkJdRnOskzfGgiRnxo50ablnCjppKZrMy391yUGUjg8I07K3PMmTfaj1hVSXrIO5ACDqCY9SoLhos7jlO0IODSdRV1-r6Q/44e/AB7O86zvRHetC1dD_jqyRg/h0/h001.FajTvVs1DS87jTStck_rZzo_FGA_3Gc4FO0kP8Gwu7o",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 196,
+      "program": "Gettysburg College Summer Programs",
+      "organization": "Gettysburg College",
+      "link": "https://www.gettysburg.edu/offices/conference-event-services/summer-programs/civil-war-camp/",
+      "status": "broken",
+      "httpStatus": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "id": 197,
+      "program": "Scripps Research Institute, La Jolla, CA – Program Details",
+      "organization": "Scripps Research Institute",
+      "link": "https://education.scripps.edu/k-12-outreach/ca-outreach/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 198,
+      "program": "Neeley Analytics Academy",
+      "organization": "Texas Christian University, Neeley School of Business",
+      "link": "https://www.neeley.tcu.edu/Page/TCU-Neeley-Analytics-Academy/bfe90666-9f4d-4d6b-91e8-c9026714831e",
+      "status": "broken",
+      "httpStatus": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "id": 199,
+      "program": "Wharton Global Youth Program",
+      "organization": "Wharton/University of Pennsylvania",
+      "link": "https://globalyouth.wharton.upenn.edu/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 200,
+      "program": "UCLA Game Lab High School Summer Institute",
+      "organization": "UCLA",
+      "link": "https://summer.arts.ucla.edu/game-lab",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 201,
+      "program": "Cornell SCE Precollege Studies",
+      "organization": "Cornell University",
+      "link": "https://sce.cornell.edu/precollege",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 202,
+      "program": "UCLA Design Media Arts",
+      "organization": "UCLA",
+      "link": "https://c1xj7.r.a.d.sendibm1.com/mk/cl/f/sh/1t6Af4OiGsE8LR1YiffdUrzncDMW2Q/dr1xK-cPMCNP",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 203,
+      "program": "Pre-College at Northwestern",
+      "organization": "Northwestern University",
+      "link": "https://sps.northwestern.edu/pre-college/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 204,
+      "program": "UCLA Artificial Intelligence and Art (AI & Art) Summer Institute",
+      "organization": "UCLA",
+      "link": "https://summer.arts.ucla.edu/ai-art",
+      "status": "broken",
+      "httpStatus": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "id": 205,
+      "program": "Leadership Initiatives Summer Internship Program",
+      "organization": "Leadership Initiatives: Youth Development Programs",
+      "link": "https://lichangesummer.org/2023/advanced-law-trial-internship/",
+      "status": "broken",
+      "httpStatus": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "id": 206,
+      "program": "Immerse Education",
+      "organization": "Immerse Education",
+      "link": "https://www.immerse.education/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 207,
+      "program": "Georgetown PreCollege Online Program",
+      "organization": "Georgetown University",
+      "link": "https://georgetown.precollegeprograms.org/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 208,
+      "program": "Summer TUTTI Performing Arts Camp",
+      "organization": "Denison University",
+      "link": "https://mx.technolutions.net/ss/c/u001.-4dh56bp0XcdctXbbZobLbOwQaWS4aVMlAE7yMi3Or1Q0CgZDeWZlEsE1j7-ph9i/4nh/qt9KtDMLS4KZBjTyF7NSWw/h2/h001.FbPnWrrPQWxA1t1v6I9QxQtwLuvHn1nZ9ikoiw1Qxgk",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 209,
+      "program": "Where There Be Dragons",
+      "organization": "Where There Be Dragons",
+      "link": "https://www.wheretherebedragons.com/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 210,
+      "program": "RISD Summer Teen Art Institute",
+      "organization": "Rhode Island School of Design (RISD)",
+      "link": "https://mx.technolutions.net/ss/c/u001.KDW4Io7FlnyLZPy645sEZ32tTf45nFrUFz_KnE6Rf6jFbUZNCeG_c4kFuMqx-GPQE0MDb94RKhtXTu4-O1l8jnxbbWAZfXIAsxnbXFyDMohEJD7cYveO0U3CD3DNiJGUU-sKYXf7TlPAjg2Z9A1HG8zFLqx8bwM-nH1vDMGkzr7b00chlZQxamwhaDWsIrDN/4ni/OxIXxLiXTKW1USKovePAwQ/h1/h001.jre1NHkHJ37hz269_rBJnHcblJZepZ57DS4Ckb_ttes",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 211,
+      "program": "Pre-College at Syracuse",
+      "organization": "Syracuse University",
+      "link": "https://precollege.syr.edu/programs-courses/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 212,
+      "program": "High School Research Scholars Program",
+      "organization": "Blackwell Research Institute",
+      "link": "https://www.bwnri.org/hsrs",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 213,
+      "program": "Global Works",
+      "organization": "Various Locations",
+      "link": "https://www.globalworkstravel.com/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 214,
+      "program": "Reynolds Young Writers Workshop",
+      "organization": "Denison University",
+      "link": "https://mx.technolutions.net/ss/c/u001.-rzlI3vmgVoHz3FfY0COjaS_H2XIeSwYVME7VPcScmUT7hVU3UOs7Ehwk2rLhLWN/4np/r_R8_f9hSEOfvfwPvotVKA/h2/h001.3cVyI567RXO_S6KjHVTKUORq4eG9VIPQNDfM0xUgXiI",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 215,
+      "program": "UCSB Sports Industry Academy Summer Program",
+      "organization": "UC Santa Barbara",
+      "link": "https://www.sportsindustryacademy.com/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 216,
+      "program": "Great Books & Big Ideas: Freedom, Government, & Law",
+      "organization": "Great Books Summer Programs",
+      "link": "https://greatbookssummer.acemlna.com/lt.php?x=4lZy~GE2KXPO55J9z_-6ghRtAHVUiNAhkMxlX8M3J3DP6a38_ky7x.Vv1n4Rzk~w_x6wXHXIIoGa65_62NyYUOFw1nM",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 217,
+      "program": "Young Founder’s Lab",
+      "organization": "Young Founder’s Lab",
+      "link": "https://airtable.com/apprzr1j8zGIMBupG/pagK2B9rPHMMEszoL/form",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 218,
+      "program": "High School Summer Scholars Program",
+      "organization": "Washington University - St. Louis",
+      "link": "https://precollege.washu.edu/high-school-summer-scholars-program",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 219,
+      "program": "Carnegie Mellon University Pre-College Leadership Development Program",
+      "organization": "Carnegie Mellon University",
+      "link": "https://www.cmu.edu/pre-college/academic-programs/leadership-development.html",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 220,
+      "program": "Inspirit AI",
+      "organization": "Inspirit AI",
+      "link": "https://www.inspiritai.com/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 221,
+      "program": "Pre-College at Montana",
+      "organization": "University of Wyoming",
+      "link": "https://www.umt.edu/pre-college/summer-exploration/default.php",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 222,
+      "program": "University of Montana-Schwanke Honors Institute",
+      "organization": "University of Montana",
+      "link": "https://www.umt.edu/honors-college/admissions/schwanke-honors-institute/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 223,
+      "program": "IDTech",
+      "organization": "Various college campuses around the United States",
+      "link": "https://www.idtech.com/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 224,
+      "program": "MITES Summer (MIT Introduction to Technology, Engineering & Science)",
+      "organization": "MIT",
+      "link": "https://mites.mit.edu/discover-mites/mites-summer/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 225,
+      "program": "Abbey Road",
+      "organization": "Abbey Road",
+      "link": "https://www.goabbeyroad.com/study-abroad-summer-programs/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 226,
+      "program": "IGNITE Young Minds",
+      "organization": "University of Cambridge",
+      "link": "https://www.learnwithleaders.com/camps/cambridgesummercamp/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 227,
+      "program": "Rice University Precollege Program",
+      "organization": "Rice University",
+      "link": "https://precollege.rice.edu",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 228,
+      "program": "Meridian International Center’s Future Leaders Academy",
+      "organization": "Meridian International Center",
+      "link": "https://leadership.meridian.org/future-leaders-academy",
+      "status": "broken",
+      "httpStatus": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "id": 229,
+      "program": "American Collegiate Adventures (ACA)",
+      "organization": "American Collegiate Adventures",
+      "link": "https://acasummer.com/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 230,
+      "program": "UCLA Arts High School Summer Institutes",
+      "organization": "UCLA",
+      "link": "https://summer.arts.ucla.edu/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 231,
+      "program": "Harvey Mudd ASPIRE Summer Academy",
+      "organization": "Harvey Mudd College",
+      "link": "https://www.hmc.edu/aspire/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 232,
+      "program": "Women, Gender & Representation",
+      "organization": "Smith College",
+      "link": "https://www.smith.edu/academics/precollege-programs/women-gender-representation",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 233,
+      "program": "Putney Travel: Pre-College Programs",
+      "organization": "Putney Student Travel",
+      "link": "https://precollege.goputney.com/programs/?_ga=2.222065562.321784310.1638390117-1816162196.1638390117",
+      "status": "broken",
+      "httpStatus": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "id": 234,
+      "program": "Rice University ELITE Tech Summer Camp",
+      "organization": "Rice University",
+      "link": "https://summer.rice.edu/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 235,
+      "program": "Scripps Research Institute High School Internship Program",
+      "organization": "Scripps Research Institute",
+      "link": "http://education.scripps.edu/community/california/hsintern/index.html",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 236,
+      "program": "Stevens Virtual Pre-College Program",
+      "organization": "Stevens Institute of Technology",
+      "link": "https://www.stevens.edu/admissions/pre-college-programs/summer-2021-virtual-pre-college-programs",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 237,
+      "program": "Ecology Program International",
+      "organization": "Ecology Program International",
+      "link": "https://www.ecologyproject.org/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 238,
+      "program": "Veritas AI",
+      "organization": "Lumiere Education",
+      "link": "https://drive.google.com/file/d/14Rz0Y-bErFgiYdR6Y1pc29ZkE1L_Jlge/view?_hsenc=p2ANqtz-_LV1yB51zqU___irmYqiV6ImR3AxW1EWePclLIeav1x9k3_Ki30uoUVVrA4McwfFSA9ZO9RuCrcMm-YW1enJQGugQ_dg&_hsmi=294875803",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 239,
+      "program": "Summer Science & Engineering Programs",
+      "organization": "Smith College",
+      "link": "https://www.smith.edu/academics/precollege-programs/homepage",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 240,
+      "program": "Summer Session at Phillips Academy (Andover)",
+      "organization": "Phillips Academy",
+      "link": "https://www.andover.edu/summer/on-campus-programs",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 241,
+      "program": "Teen Life - Summer Programs",
+      "organization": "Teen Life",
+      "link": "https://www.teenlife.com/category/summer/?program-type=summer",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 242,
+      "program": "UC-Santa Barbara Summer Research Academies",
+      "organization": "UC-Santa Barbara",
+      "link": "https://summer.ucsb.edu/programs/summer-research-academies/overview",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 243,
+      "program": "UC-Santa Barbara Reseach Mentorship Program",
+      "organization": "UC-Santa Barbara",
+      "link": "https://summer.ucsb.edu/programs/research-mentorship-program/overview",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 244,
+      "program": "Villanova University NovaEdge Virtual Engineering Summer Program",
+      "organization": "Villanova University",
+      "link": "https://www1.villanova.edu/university/summer-sessions/pre-college-summer-academy.html",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 245,
+      "program": "Virginia Tech - Science Camps",
+      "organization": "Virginia Tech",
+      "link": "https://www.science.vt.edu/get-involved/camps.html",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 246,
+      "program": "Worcester Polytechnic Institute College Credit Jumpstart",
+      "organization": "WPI",
+      "link": "http://click.discover.wpi.edu/?qs=e73a1d45575fe860d5e8c16b23e22814c1f22bb978d5c717809378491e1f0d74f9b27a2aa86fed58da089503d8bbdddf",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 247,
+      "program": "Pre-College at Johns Hopkins (Engineering)",
+      "organization": "Johns Hopkins University",
+      "link": "https://ei.jhu.edu/?utm_campaign=ei_su25_rfi&utm_medium=email&utm_source=constantcontact&utm_term=counselor&utm_content=future_is",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 248,
+      "program": "Academic and Enrichment Program",
+      "organization": "UCSB",
+      "link": "https://www.summer.ucsb.edu/pre-college/pre-college-programs",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 249,
+      "program": "Adelphi University Pre-College Program: Computer Programming and VP",
+      "organization": "Adelphi University",
+      "link": "https://www.adelphi.edu/high-school-students/summer-pre-college-program/programs/computer-programming/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 250,
+      "program": "AI Scholars",
+      "organization": "Online/Virtual",
+      "link": "https://www.inspiritai.com/liveonline",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 251,
+      "program": "Boston Leadership Institute",
+      "organization": "Boston Leadership Institute",
+      "link": "https://www.bostonleadershipinstitute.com/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 252,
+      "program": "Bucknell University Engineering Camp",
+      "organization": "Bucknell University",
+      "link": "https://www.bucknell.edu/admissions-aid/plan-visit/camps-conferences-visit-programs/engineering-camp",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 253,
+      "program": "Carleton Summer Liberal Arts Institute (Comp. Sci., etc.)",
+      "organization": "Carelton College",
+      "link": "https://www.carleton.edu/summer/pre-college/programs/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 254,
+      "program": "CIAO! Center for Introduction to Architecture Overseas",
+      "organization": "Center for Sustainable Urbanism (Sudbury, MA)",
+      "link": "https://ciaocfsu.org/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 255,
+      "program": "Circular Innovation Challenge",
+      "organization": "Lewis & Clark College",
+      "link": "https://mx.technolutions.net/ss/c/u001.KDW4Io7FlnyLZPy645sEZ5f2IzHD1tu-9Xj3zAoAy1SVhob4_NGpIx6QMb38OntAL4X3dRtWFlZoqY7nPzwVyupjSaVQqqelWbzsjUFajZHZbOgYbFyWm_8jfvcaLnqN/45q/krF4KuINRruzqrG7BPktxg/h10/h001.yhca5Ys0uLpXxKbyHrvy1c9p615AhNUhD-0DILAQCII",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 256,
+      "program": "DEEP Summer Academy",
+      "organization": "University of Toronto",
+      "link": "https://outreach.engineering.utoronto.ca/high-school-program/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 257,
+      "program": "Diablo Valley College Environmental Engineering Career Academy",
+      "organization": "Diablo Valley College",
+      "link": "https://www.dvc.edu/future/career-pathways/career-academies/environmental-engineering.html#",
+      "status": "broken",
+      "httpStatus": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "id": 258,
+      "program": "Pre-College at USC",
+      "organization": "University of Southern California",
+      "link": "https://precollege.usc.edu/summer-programs/?utm_source=mailchimp&utm_medium=email&utm_campaign=november_2024_app_launch",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 259,
+      "program": "Engineering Innovation Summer Program",
+      "organization": "Johns Hopkins University",
+      "link": "https://ei.jhu.edu/",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 260,
+      "program": "Hollinsummer Program",
+      "organization": "Hollins University",
+      "link": "https://www.hollins.edu/academics/hollinsummer/",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 261,
+      "program": "Illinois Tech - Elevate College Prep",
+      "organization": "Illinois Tech",
+      "link": "https://www.iit.edu/academics/elevate-college-prep/summer-programs?utm_source=email-reg-open-counselors&utm_medium=txt&utm_campaign=ecpsu24&utm_content=programofferings",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 262,
+      "program": "It Girls Summer Program - Syracuse",
+      "organization": "Syracuse University",
+      "link": "https://mx.technolutions.net/ss/c/u001.TwCj6xNuR8LTdwGm8q_jnWe0-nG8X4IQdocxGd5a5mjdjIve4K00sCdr0NrwapV9fDfSfirRcoRu14OO4Utljm0sMBHgxeAzG4jfM09He2Vx85kCyoUeeVbXgPfvlY275hTQ7Xyl5pLyZ5LTtVzGAXb6UHLesqkDu-i3ezmd6S7vju6y_TF291rriNsn_nQg/45t/32YAt8d2RcauYTTcXkW0rA/h1/h001.I6wBnVzH4Phh8dgYBcQx7ZzALUPi77x20eV-yViLB8M",
+      "status": "broken",
+      "httpStatus": 404,
+      "reason": "HTTP 404"
+    },
+    {
+      "id": 263,
+      "program": "LMU Summer Pre-College Program",
+      "organization": "Loyola Marymount University",
+      "link": "http://summer.lmu.edu/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 264,
+      "program": "Marine Science Education",
+      "organization": "SEACAMP San Diego",
+      "link": "https://www.seacamp.com/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 265,
+      "program": "Medical Immersion Summer Academy (MISA)",
+      "organization": "MISA Office",
+      "link": "http://misahealth.com/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 266,
+      "program": "Michigan Math and Science Scholars",
+      "organization": "University of Michigan",
+      "link": "https://sites.lsa.umich.edu/mmss/",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 267,
+      "program": "National Youth Leadership Forum (NYLF)",
+      "organization": "Various locations",
+      "link": "https://www.envisionexperience.com/explore-our-programs/national-youth-leadership-forum-medicine",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 268,
+      "program": "Oxbridge Academic Programs",
+      "organization": "Oxbridge Academic Programs",
+      "link": "http://www.oxbridgeprograms.com/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 269,
+      "program": "Pacific Summer High School Institute",
+      "organization": "University of the Pacific",
+      "link": "https://www.pacific.edu/about-pacific/summer/precollege-summer-program",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 270,
+      "program": "Pre-College at Columbia Climate School",
+      "organization": "Columbia University",
+      "link": "https://www.climate.columbia.edu/pre-college-programs/applications",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 271,
+      "program": "Pre-College at Johns Hopkins",
+      "organization": "Johns Hopkins University/Add'l Locations",
+      "link": "https://ei.jhu.edu/",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 272,
+      "program": "Pre-College at Sewanee (Field Studies Experience)",
+      "organization": "University of the South (Sewanee)",
+      "link": "https://new.sewanee.edu/academics/summer-in-sewanee/high-school-students/pre-college-field-studies-experience/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 273,
+      "program": "Pre-College at Stevens Institute of Technology",
+      "organization": "Stevens Institute of Technology",
+      "link": "https://www.stevens.edu/page-minisite-landing/pre-college-programs",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 274,
+      "program": "Summer Multicultural Engineering Training (SUMMET)",
+      "organization": "Colorado School of Mines",
+      "link": "https://apply.mines.edu/register/?id=5fec6b37-5010-4f2e-9b77-8e86bc4a09d9",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 275,
+      "program": "Pre-College at Worcester Polytechnic Institute (WPI)",
+      "organization": "Worcester Polytechnic Institute",
+      "link": "https://www.wpi.edu/academics/pre-collegiate/summer-programs",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 276,
+      "program": "Pre-College Summer Programs at Johns Hopkins",
+      "organization": "Johns Hopkins University",
+      "link": "https://summer.jhu.edu/programs-courses/pre-college-programs/",
+      "status": "blocked",
+      "httpStatus": 403,
+      "reason": "HTTP 403"
+    },
+    {
+      "id": 277,
+      "program": "Pre-College Summer Programs at University of the Pacific",
+      "organization": "University of the Pacific",
+      "link": "https://www.pacific.edu/about-pacific/summer/precollege-summer-program",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 278,
+      "program": "Program in Math for Young Scientists (PROMYS)",
+      "organization": "Boston University",
+      "link": "https://promys.org/programs/promys/for-students/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 279,
+      "program": "Project Select: Rising Sophomores & Juniors",
+      "organization": "Rose-Hulman Institute of Technology",
+      "link": "https://www.rose-hulman.edu/admissions-and-aid/early-planning/project-select/index.html",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 280,
+      "program": "The Young Writers Online Creative Writing Workshop for Teen Writers",
+      "organization": "Stony Brook University",
+      "link": "https://mx.technolutions.net/ss/c/u001.jxaZRujEt1lhE0WEp4QewGhu8tczz9poQcvnJURJEx5H4Zh-S2ShgsusBlyPrBK82cuYSYR22hDfVQzlvq97TH7C9QYCFb_J912Lmya4idtY_BFCcX8dAGTCO_ixAoPVc8aaxpv5Sr8usUdPnHFNLg/4ux/z8kxDDxPRfOD9Cbd0ajELA/h1/h001.PA7Ot_D-7yRa8vPNbEMEHjQo1fY4lutmPLhRJUr5XAk",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 281,
+      "program": "Vanderbilt Programs for Talented Youth",
+      "organization": "Virtual",
+      "link": "http://pty.vanderbilt.edu/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 282,
+      "program": "Pre-College at Kenyon College",
+      "organization": "Kenyon College",
+      "link": "https://mx.technolutions.net/ss/c/u001.jxaZRujEt1lhE0WEp4QewA4cBBfBtFLr-NHFafk_UDfgpSbTJwk_8De_50fHowDXfQ5ypGT22xxSDqdwBsw98Q/4v7/6FAOt5plQQWOuTuvhERQXg/h0/h001.Hdrzf45phqlTiAH1zgj58XZRcx6MRjLmydU_L1ZVbZE",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 283,
+      "program": "Kenyon College Camp 4",
+      "organization": "Kenyon College",
+      "link": "https://www.kenyon.edu/offices-and-services/camp-4/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 284,
+      "program": "Kenyon Review Young Writers",
+      "organization": "Kenyon College",
+      "link": "https://mx.technolutions.net/ss/c/u001.G9fBb_YPV4ZsjUf5i6nrJ6BbcQNUu5AQc0HD4b5Y2lmgpZ2PsJLyIa5ADOhn2YIIv1fUg_8K-l8JZb3VcXURvOmU8rxmC6XTRMM5EiICTzq11CRSk74gy7uFh9BjRA8C/4v7/6FAOt5plQQWOuTuvhERQXg/h2/h001.qF7v6VQ8XKORSv_hwvVW0fRmLqNdn4CqWwoiq5hxN8g",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 285,
+      "program": "Worcester Polytechnic Institute Summit",
+      "organization": "Worcester Polytechnic Institute",
+      "link": "https://www.wpi.edu/academics/pre-collegiate/summer-programs/summit",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 286,
+      "program": "Pre-College at Macalaster College",
+      "organization": "Macalaster College",
+      "link": "https://www.macalester.edu/admissions/us-admissions/pre-at-mac-7-day/?utm_campaign=adm-c&utm_content=htc&utm_medium=email&utm_source=adm",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 287,
+      "program": "Seoul Quest",
+      "organization": "Ewha Womans University's Language Education Institute",
+      "link": "https://l.lnkrelay.com/l/ad48a34ec8850efb89a0873df6e49b1a0977e399?u=13411224",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 288,
+      "program": "Pioneer Research Institute",
+      "organization": "Pioneer Academics",
+      "link": "https://pioneeracademics.com/?utm_source=addreminderselectat&utm_medium=email&utm_campaign=outreach2027",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 289,
+      "program": "Harvard Medical School Pre-College Online Certificate Program",
+      "organization": "Harvard University",
+      "link": "https://pc.hms.harvard.edu/?utm_source=internal&utm_medium=email&utm_campaign=hm_counselorleadsmonthly&utm_content=dec",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    },
+    {
+      "id": 290,
+      "program": "Summer 2027 Hvar, Croatia Science & Culture Program",
+      "organization": "The Boz Institute",
+      "link": "https://bozinstitute.org/",
+      "status": "ok",
+      "httpStatus": 200,
+      "reason": null
+    }
+  ]
+}
