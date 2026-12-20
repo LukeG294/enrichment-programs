@@ -105,4 +105,11 @@ describe("mapRow", () => {
     expect(mapRow({ id: "   ", program: "Whitespace ID", organization: "Org" })).toBeNull()
     expect(mapRow({ id: null, program: "Null ID", organization: "Org" })).toBeNull()
   })
+
+  it("skips rows that have an id but no program or organization (ids pre-filled ahead of data)", () => {
+    expect(mapRow({ id: "500" })).toBeNull()
+    expect(mapRow({ id: "500", program: "", organization: "" })).toBeNull()
+    expect(mapRow({ id: "500", program: "   ", organization: "Org" })).toBeNull()
+    expect(mapRow({ id: "500", program: "Program", organization: "   " })).toBeNull()
+  })
 })
