@@ -48,10 +48,19 @@ export const mapRow = (row: Record<string, unknown>): CounselingProgram | null =
     return null
   }
 
+  // The Sheet's id column is pre-filled many rows ahead so contributors
+  // never have to pick the next id by hand — those rows have an id but
+  // nothing else, and must not surface as empty program cards.
+  const program = String(row.program ?? "").trim()
+  const organization = String(row.organization ?? "").trim()
+  if (!program || !organization) {
+    return null
+  }
+
   return {
     id,
-    program: String(row.program ?? "").trim(),
-    organization: String(row.organization ?? "").trim(),
+    program,
+    organization,
     location: toNullableString(row.location),
     description: toNullableString(row.description),
     link: toNullableString(row.link),
