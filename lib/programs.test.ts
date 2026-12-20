@@ -99,4 +99,10 @@ describe("mapRow", () => {
     expect(mapRow({ id: "abc", program: "Bad ID", organization: "Org" })).toBeNull()
     expect(mapRow({ id: Number.NaN, program: "NaN ID", organization: "Org" })).toBeNull()
   })
+
+  it("skips rows with a blank, whitespace-only, or null id", () => {
+    expect(mapRow({ id: "", program: "Empty ID", organization: "Org" })).toBeNull()
+    expect(mapRow({ id: "   ", program: "Whitespace ID", organization: "Org" })).toBeNull()
+    expect(mapRow({ id: null, program: "Null ID", organization: "Org" })).toBeNull()
+  })
 })

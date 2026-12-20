@@ -39,6 +39,10 @@ const toNullableString = (value: unknown): string | null => {
 }
 
 export const mapRow = (row: Record<string, unknown>): CounselingProgram | null => {
+  if (String(row.id ?? "").trim() === "") {
+    return null
+  }
+
   const id = Number(row.id)
   if (!Number.isFinite(id)) {
     return null
