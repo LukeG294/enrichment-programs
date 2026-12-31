@@ -84,6 +84,7 @@ export default function FilterPanel({ selectedFilters, setSelectedFilters, filte
       try {
         const parsed = JSON.parse(stored)
         if (isExpandedSections(parsed)) {
+          // eslint-disable-next-line react-hooks/set-state-in-effect -- Restore browser preferences after hydration to match the initial server layout.
           setExpandedSections(parsed)
           return
         }
