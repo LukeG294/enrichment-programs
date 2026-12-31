@@ -360,20 +360,19 @@ function HomeContent() {
           </div>
 
           {RESOURCE_LINK_URL && (
-            <button
-              type="button"
-              onClick={() => {
-                window.open(RESOURCE_LINK_URL)
-              }}
+            <a
+              href={RESOURCE_LINK_URL}
+              target="_blank"
+              rel="noreferrer"
               className="mb-6 flex w-full items-center gap-3 rounded-lg border border-primary/30 bg-primary/10 px-4 py-3 text-left transition hover:bg-primary/15"
             >
-              <GraduationCap className="h-5 w-5 shrink-0 text-primary" />
+              <GraduationCap aria-hidden="true" className="h-5 w-5 shrink-0 text-primary" />
               <span className="flex flex-wrap items-center gap-x-2">
                 <span className="font-semibold text-primary underline-offset-4 hover:underline">
                   {RESOURCE_LINK_LABEL}
                 </span>
               </span>
-            </button>
+            </a>
           )}
 
           {/* Search Bar */}
@@ -409,16 +408,18 @@ function HomeContent() {
                 <span className="text-sm font-medium text-muted-foreground">Active filters:</span>
                 {searchQuery && (
                   <button
+                    aria-label={`Remove search: ${searchQuery}`}
                     onClick={() => setSearchQuery("")}
                     className="inline-flex items-center gap-1 rounded-full bg-primary/10 px-3 py-1 text-sm text-primary hover:bg-primary/20"
                   >
                     Search: {searchQuery}
-                    <X className="h-3 w-3" />
+                    <X aria-hidden="true" className="h-3 w-3" />
                   </button>
                 )}
                 {selectedFilters.location.map((location) => (
                   <button
                     key={location}
+                    aria-label={`Remove location filter: ${location}`}
                     onClick={() =>
                       setSelectedFilters({
                         ...selectedFilters,
@@ -428,12 +429,13 @@ function HomeContent() {
                     className="inline-flex items-center gap-1 rounded-full bg-primary/10 px-3 py-1 text-sm text-primary hover:bg-primary/20"
                   >
                     {location}
-                    <X className="h-3 w-3" />
+                    <X aria-hidden="true" className="h-3 w-3" />
                   </button>
                 ))}
                 {selectedFilters.category.map((category) => (
                   <button
                     key={category}
+                    aria-label={`Remove category filter: ${category}`}
                     onClick={() =>
                       setSelectedFilters({
                         ...selectedFilters,
@@ -443,12 +445,13 @@ function HomeContent() {
                     className="inline-flex items-center gap-1 rounded-full bg-primary/10 px-3 py-1 text-sm text-primary hover:bg-primary/20"
                   >
                     {category}
-                    <X className="h-3 w-3" />
+                    <X aria-hidden="true" className="h-3 w-3" />
                   </button>
                 ))}
                 {selectedFilters.organization.map((organization) => (
                   <button
                     key={organization}
+                    aria-label={`Remove organization filter: ${organization}`}
                     onClick={() =>
                       setSelectedFilters({
                         ...selectedFilters,
@@ -458,12 +461,13 @@ function HomeContent() {
                     className="inline-flex items-center gap-1 rounded-full bg-primary/10 px-3 py-1 text-sm text-primary hover:bg-primary/20"
                   >
                     {organization}
-                    <X className="h-3 w-3" />
+                    <X aria-hidden="true" className="h-3 w-3" />
                   </button>
                 ))}
                 {selectedFilters.tags.map((tag) => (
                   <button
                     key={tag}
+                    aria-label={`Remove tag filter: ${tag}`}
                     onClick={() =>
                       setSelectedFilters({
                         ...selectedFilters,
@@ -473,7 +477,7 @@ function HomeContent() {
                     className="inline-flex items-center gap-1 rounded-full bg-primary/10 px-3 py-1 text-sm text-primary hover:bg-primary/20"
                   >
                     {tag}
-                    <X className="h-3 w-3" />
+                    <X aria-hidden="true" className="h-3 w-3" />
                   </button>
                 ))}
                 <button onClick={clearFilters} className="text-sm font-medium text-muted-foreground hover:text-foreground">
@@ -485,7 +489,7 @@ function HomeContent() {
             {/* Results Count */}
             <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
               <div className="flex items-center gap-3">
-                <h2 className="text-lg font-semibold text-foreground">
+                <h2 aria-live="polite" aria-atomic="true" className="text-lg font-semibold text-foreground">
                   <span>{resultsLabel}</span>
                 </h2>
               </div>
