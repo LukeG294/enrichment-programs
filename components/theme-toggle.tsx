@@ -12,6 +12,7 @@ export default function ThemeToggle() {
   // known during server rendering, so render a neutral placeholder until
   // mounted to avoid a hydration mismatch.
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- Wait for hydration before showing the browser's resolved theme.
     setMounted(true)
   }, [])
 

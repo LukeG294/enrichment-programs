@@ -195,9 +195,6 @@ function HomeContent() {
   useEffect(() => {
     let cancelled = false
 
-    setIsLoading(true)
-    setErrorMessage(null)
-
     loadPrograms()
       .then((data) => {
         if (!cancelled) {
@@ -283,6 +280,7 @@ function HomeContent() {
   }, [programs, debouncedSearchQuery, debouncedFilters])
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- Reset pagination only when a query or filter change survives the debounce.
     setVisibleCount(PAGE_SIZE)
   }, [debouncedSearchQuery, debouncedFilters])
 

@@ -90,11 +90,11 @@ export default function LinksPage() {
         </section>
 
         <section className="mt-10">
-          <h2 className="text-lg font-semibold text-foreground">Couldn't connect ({unreachable.length})</h2>
+          <h2 className="text-lg font-semibold text-foreground">Couldn&apos;t connect ({unreachable.length})</h2>
           <p className="mb-3 text-sm text-muted-foreground">
-            No response at all — DNS failure, connection refused, or timeout. Less certain than the "Broken" list
-            above: this can mean the site is genuinely down, but it can also mean the checker's own network (GitHub
-            Actions' shared IPs) is being firewalled by that specific institution. Worth a manual check before
+            No response at all — DNS failure, connection refused, or timeout. Less certain than the &quot;Broken&quot; list
+            above: this can mean the site is genuinely down, but it can also mean the checker&apos;s own network (GitHub
+            Actions&apos; shared IPs) is being firewalled by that specific institution. Worth a manual check before
             treating as dead.
           </p>
           {unreachable.length > 0 ? (
